@@ -1,0 +1,196 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: mintcream;
+}
+
+header{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    background-color: rgba(121, 176, 202, 0.37);
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    padding: 5px;
+}
+.logo img{
+    width: 60%;
+    height: 100%;
+}
+
+.nav{
+    width: 30%;
+    display: flex;
+    margin-left: 45%;
+    flex-direction: row;
+    justify-content: right;
+    align-items: center;
+}
+
+.nav ul{
+    display: flex;
+    font-size: 25px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bold;
+    list-style: none;
+    gap: 90px;
+    white-space: nowrap;
+}
+
+.nav ul li a{
+    text-decoration: none;
+    color: blue;
+}
+
+/* ------section1------ */
+
+.section1{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.titre{
+    width: 100%;
+    margin-top: 3%;
+    display: flex;
+    justify-content: center;
+    color: blue;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.formulaire{
+    width: 90%;
+    height: 1080px;
+    margin-top: 3%;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(121, 176, 202, 0.37);
+}
+
+.titre_form{
+    font-size: 12px;
+    margin-top: 2%;
+    color: blue;
+    display: flex;
+    justify-content: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.article1{
+    width: 100%;
+    padding: 10px;
+    margin-top: 3%;
+}
+
+.article1 h1{
+    font-size: 15px;
+}
+
+.article1 input{
+width: 90%;
+margin-top: 1%;
+border-radius: 5px;
+border: 1px solid #ccc;
+}
+
+.article2{
+    width: 100%;
+    padding: 10px;
+    margin-top: 1%;
+}
+
+.article2 h1{
+    font-size: 15px;
+}
+
+.article2 input{
+    width: 90%;
+    height: 200px;
+    margin-top: 1%;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.article3{
+    width: 100%;
+    padding: 10px;
+    margin-top: 1%;
+}
+
+.article3 h1{
+    font-size: 15px;
+}
+
+.article3 select{
+    width: 90%;
+    margin-top: 1%;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.article4{
+    width: 100%;
+    padding: 10px;
+    margin-top: 1%;
+}
+
+.article4 h1{
+    font-size: 15px;
+}
+
+.article4 input{
+    width: 90%;
+    height: 200px;
+    margin-top: 1%;
+    border-radius: 5px;
+border: 1px solid #ccc;
+}
+
+.article5{
+    width: 90%;
+    padding: 10px;
+    margin-top: 1%;
+}
+
+.article5 h1{
+    font-size: 15px;
+}
+
+.article5 input{
+    margin-top: 1%;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.article4 input:focus{
+    color: black;
+    
+
+}
+
+.article6 button{
+    width: 10%;
+    height: 30px;
+    margin-top: 1%;
+    border: none;
+    border-radius: 5px;
+    background-color: blue;
+    color: white;;
+}
+
+.article6{
+    padding: 10px;
+    margin-top: 1%;
+}
+
+
